@@ -1,5 +1,3 @@
-# FAQ:
-
 ### What is this for?
 
 The Google Lighthouse Helper is for automation of SEO analyses via the Google Lighthouse module. It does not improve the Website performance in any way!
